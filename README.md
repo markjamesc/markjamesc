@@ -11,7 +11,7 @@ I use AI to accelerate analysis and enforce independent code, parity, and formal
 
 ## Additional projects
 
-- [intent-to-analytics-code](https://github.com/markjamesc/intent-to-analytics-code) — Lightweight single-AI kit (`v0.1.0`) for turning defined metric requests into checked SQL extracts, modular tidyverse R, Excel workbooks, and Shiny apps.
+- [intent-to-analytics-code](https://github.com/markjamesc/intent-to-analytics-code) — Lightweight single-AI kit (`v0.2.0`) for turning defined metric requests into checked SQL extracts, modular tidyverse R, Excel workbooks, and Shiny apps.
 - [fulfilliq-2.0](https://github.com/markjamesc/fulfilliq-2.0) — Reconciled independent SQL and R analyses of performance across 3,095 sellers.
 - [chicago-311-dispatch-priority](https://github.com/markjamesc/chicago-311-dispatch-priority) — Classified 222,002 requests and caught and repaired a time zone defect affecting 104 labels.
 - [pricepoint](https://github.com/markjamesc/pricepoint) — Retail pricing decision case using M5 data.
